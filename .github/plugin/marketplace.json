@@ -12,7 +12,7 @@
       "name": "weilliptic-receipts",
       "source": "./",
       "description": "Audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Weilliptic"
       },
