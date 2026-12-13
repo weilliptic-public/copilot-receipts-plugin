@@ -1,0 +1,23 @@
+{
+  "name": "weilliptic-copilot",
+  "owner": {
+    "name": "Weilliptic",
+    "email": "engg@weilliptic.com"
+  },
+  "metadata": {
+    "description": "Weilliptic AI audit tools for GitHub Copilot CLI"
+  },
+  "plugins": [
+    {
+      "name": "weilliptic-receipts",
+      "source": "./",
+      "description": "Audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Weilliptic"
+      },
+      "homepage": "https://codensics.weilliptic.ai",
+      "keywords": ["audit", "weilchain", "receipts", "ai-provenance", "copilot"]
+    }
+  ]
+}
