@@ -1,0 +1,1 @@
+# copilot-receipts-plugin
