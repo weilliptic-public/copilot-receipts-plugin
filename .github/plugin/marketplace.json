@@ -18,6 +18,21 @@
       },
       "homepage": "https://codensics.weilliptic.ai",
       "keywords": ["audit", "weilchain", "receipts", "ai-provenance", "copilot"]
+    },
+    {
+      "name": "weilliptic-receipts-windows",
+      "source": {
+        "source": "github",
+        "repo": "weilliptic-public/copilot-receipts-plugin-windows",
+        "ref": "v0.1.1"
+      },
+      "description": "Windows only: audit AI code changes made with GitHub Copilot on Weilchain. Records every file edit as a blockchain receipt.",
+      "version": "0.1.1",
+      "author": {
+        "name": "Weilliptic"
+      },
+      "homepage": "https://codensics.weilliptic.ai",
+      "keywords": ["audit", "weilchain", "receipts", "ai-provenance", "copilot", "windows"]
     }
   ]
 }
