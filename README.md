@@ -5,21 +5,22 @@ GitHub Copilot CLI plugin that audits AI-assisted code changes on Weilchain. Aut
 This repository is two things:
 
 - **The macOS plugin**, `weilliptic-receipts` (the files here: `bin/`, `hooks/`, `.github/plugin/plugin.json`).
-- **The Weilliptic Copilot marketplace**, `weilliptic-copilot` (`.github/plugin/marketplace.json`). It lists the macOS plugin from this repository and the Windows plugin from its own repository, pinned to a release tag:
+- **The Weilliptic Copilot marketplace**, `weilliptic-copilot` (`.github/plugin/marketplace.json`). It lists the macOS plugin from this repository and the Windows and Linux plugins from their own repositories, pinned to a release tag:
 
 | Plugin | For | Plugin repository |
 |---|---|---|
 | `weilliptic-receipts` | macOS (Apple silicon) | this repository |
 | `weilliptic-receipts-windows` | Windows 10 and 11 (x64) | [`copilot-receipts-plugin-windows`](https://github.com/weilliptic-public/copilot-receipts-plugin-windows) |
+| `weilliptic-receipts-linux` | Linux and WSL on Windows (x86_64 and arm64) | [`copilot-receipts-plugin-linux`](https://github.com/weilliptic-public/copilot-receipts-plugin-linux) |
 
-Install the one for your operating system; the other one won't run on your machine.
+Install the one for your operating system; the others won't run on your machine. In **WSL**, Copilot runs inside Linux (also for VS Code connected to WSL), so install the Linux plugin in the WSL terminal.
 
 ## Setup
 
 ### Prerequisites
 
 - [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli) 1.0.125 or later, signed in
-- Your Weilliptic wallet, exported from the browser extension. The hooks find `wallet.wc` in your Downloads folder; to keep it elsewhere, set:
+- Your Weilliptic wallet, exported from the browser extension. The hooks find `wallet.wc` in your Downloads folder (in WSL, also in your Windows Downloads folder); to keep it elsewhere, set:
 
 ```bash
 export WEILLIPTIC_ACCOUNT_FILE="/path/to/your/wallet.wc"
@@ -45,6 +46,12 @@ or on Windows:
 copilot plugin install weilliptic-receipts-windows@weilliptic-copilot
 ```
 
+or on Linux and in WSL:
+
+```bash
+copilot plugin install weilliptic-receipts-linux@weilliptic-copilot
+```
+
 Restart VS Code afterwards if you use Copilot there.
 
 **Copilot CLI on Windows:** Copilot CLI 1.0.129 doesn't run the plugin's session-start hook, which installs the git hooks in a repository, so commits made only with Copilot CLI aren't linked to their receipts yet. Copilot in VS Code, and the other Weilliptic plugins, install them. Receipts and billing for each change work either way.
@@ -56,7 +63,7 @@ copilot plugin marketplace update weilliptic-copilot
 copilot plugin update weilliptic-receipts@weilliptic-copilot
 ```
 
-(`weilliptic-receipts-windows@weilliptic-copilot` on Windows.)
+(`weilliptic-receipts-windows@weilliptic-copilot` on Windows, `weilliptic-receipts-linux@weilliptic-copilot` on Linux.)
 
 ### Remove
 
