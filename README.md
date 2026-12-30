@@ -93,7 +93,7 @@ copilot --plugin-dir /path/to/copilot-receipts-plugin
 | Hook | Trigger | Purpose |
 |---|---|---|
 | `copilot-pretooluse-hook` | Every Bash/Edit/Write/Create tool use (pre) | Checks token balance / audit quota before allowing tool execution |
-| `copilot-audit-hook` | Every Bash/Edit/Write/Create tool use (post) | Records each file edit as a blockchain receipt and debits tokens |
+| `copilot-audit-hook` | Every Bash/Edit/Write/Create tool use (post) | Records each file edit as a tamper-evident receipt and debits tokens |
 | `copilot-user-prompt-submit-hook` | Prompt submitted | Records the prompt for the turn's receipts |
 | `copilot-stop-hook` | End of turn | Debits the turn's remaining LLM calls and links the prompt to its receipts |
 | `copilot-session-start-hook` | Session start | Installs the git hook in the project |

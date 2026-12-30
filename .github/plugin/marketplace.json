@@ -11,8 +11,8 @@
     {
       "name": "weilliptic-receipts",
       "source": "./",
-      "description": "Audit AI code changes on Weilchain. Records every file edit as a blockchain receipt.",
-      "version": "0.2.3",
+      "description": "Audit AI code changes on Weilchain. Records every file edit as a tamper-evident receipt.",
+      "version": "0.2.4",
       "author": {
         "name": "Weilliptic"
       },
@@ -26,7 +26,7 @@
         "repo": "weilliptic-public/copilot-receipts-plugin-windows",
         "ref": "v0.1.1"
       },
-      "description": "Windows only: audit AI code changes made with GitHub Copilot on Weilchain. Records every file edit as a blockchain receipt.",
+      "description": "Windows only: audit AI code changes made with GitHub Copilot on Weilchain. Records every file edit as a tamper-evident receipt.",
       "version": "0.1.1",
       "author": {
         "name": "Weilliptic"
@@ -41,7 +41,7 @@
         "repo": "weilliptic-public/copilot-receipts-plugin-linux",
         "ref": "v0.1.0"
       },
-      "description": "Linux and WSL (x86_64 and arm64): audit AI code changes made with GitHub Copilot on Weilchain. Records every file edit as a blockchain receipt.",
+      "description": "Linux and WSL (x86_64 and arm64): audit AI code changes made with GitHub Copilot on Weilchain. Records every file edit as a tamper-evident receipt.",
       "version": "0.1.0",
       "author": {
         "name": "Weilliptic"
